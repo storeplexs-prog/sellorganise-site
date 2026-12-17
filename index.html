@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SellOrganise · Run every seller account from one place</title>
+<meta name="description" content="SellOrganise is one app for marketplace sellers: daily plan, orders and RTO, stock, profit, seller panel analysis and Meesho label sorting for Flipkart, Amazon, Meesho, Etsy and Shopify. Works on web, Windows and Android.">
+<meta property="og:title" content="SellOrganise">
+<meta property="og:description" content="Every channel. One calm place. Orders, stock, profit and labels for Flipkart, Amazon, Meesho, Etsy and Shopify.">
+<meta name="theme-color" content="#065F46">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23059669'/%3E%3Cpath d='M9 12l7-4 7 4-7 4z' fill='%23fff'/%3E%3Cpath d='M9 16l7 4 7-4M9 20l7 4 7-4' fill='none' stroke='%23D1FAE5' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#111827;--ink2:#1F2937;--muted:#6B7280;--bg:#F6F6F2;--card:#fff;--line:#E7E5E0;--brand:#059669;--brandDark:#065F46;--mint:#D1FAE5;
+--fk:#2874F0;--amz:#FF9900;--msh:#E2367E;--etsy:#F1641E;--shop:#5E8E3E}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 Inter,"Segoe UI",Roboto,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+.btn{display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s,background .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 24px -8px rgba(5,150,105,.6)}
+.btn-primary:hover{background:#047857}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn svg{width:18px;height:18px}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:rgba(11,26,22,.82);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:#fff;letter-spacing:-.2px}
+.logo i{width:32px;height:32px;border-radius:9px;background:var(--brand);display:grid;place-items:center}
+.links{display:flex;gap:28px;color:#C9D6D1;font-size:14.5px;font-weight:500}
+.links a:hover{color:#fff}
+nav .btn{height:40px;padding:0 16px;font-size:14px}
+
+/* hero */
+.hero{background:radial-gradient(1100px 520px at 78% -10%,rgba(16,185,129,.28),transparent 60%),radial-gradient(800px 400px at -10% 110%,rgba(5,150,105,.25),transparent 60%),linear-gradient(160deg,#0B1A16 0%,#0E2A22 55%,#0B1A16 100%);color:#fff;padding:78px 0 96px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(209,250,229,.1);border:1px solid rgba(209,250,229,.22);color:#A7F3D0;font-size:13px;font-weight:600;margin-bottom:22px}
+.tag b{width:7px;height:7px;border-radius:50%;background:#34D399;box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+h1{font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-1.8px;font-weight:800}
+h1 em{font-style:normal;background:linear-gradient(90deg,#6EE7B7,#34D399);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:18px;color:#C9D6D1;margin:22px 0 30px;max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
+.chip{display:flex;align-items:center;gap:7px;font-size:13px;color:#D7E3DF;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.chip i{width:8px;height:8px;border-radius:50%}
+
+/* app preview */
+.preview{background:#F6F6F2;border-radius:20px;padding:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);transform:perspective(1400px) rotateY(-7deg) rotateX(3deg);color:var(--ink)}
+.pv-top{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#0B1A16,#0E3328);border-radius:14px;padding:16px 18px;color:#fff}
+.pv-top small{color:#9FB8B0;font-size:11.5px}
+.pv-top .big{font-size:24px;font-weight:800;color:#6EE7B7;letter-spacing:-.5px}
+.pv-pill{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(110,231,183,.15);color:#6EE7B7}
+.pv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+.pv-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px}
+.pv-card .l{font-size:11px;color:var(--muted);font-weight:500}
+.pv-card .v{font-size:19px;font-weight:800;letter-spacing:-.4px}
+.pv-row{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;margin-top:10px}
+.pv-list .it{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid #F0EEE9;font-size:12.5px}
+.pv-list .it:last-child{border:0}
+.pv-list .it i{width:9px;height:9px;border-radius:3px}
+.pv-list .it span{flex:1}
+.pv-list .it b{font-size:12px}
+.pv-list .it .done{width:16px;height:16px;border-radius:5px;border:2px solid #CBD5D1;flex:none}
+.pv-list .it .done.on{background:var(--brand);border-color:var(--brand)}
+.bars .b{display:flex;align-items:center;gap:8px;font-size:11.5px;margin:7px 0}
+.bars .b span{width:58px;color:var(--muted)}
+.bars .b em{height:8px;border-radius:4px;display:block}
+.ttl{font-size:12px;font-weight:700;margin-bottom:4px}
+
+/* sections */
+section{padding:92px 0}
+.eyebrow{color:var(--brand);font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;letter-spacing:-1px;font-weight:800;margin:10px 0 14px}
+.sub{color:var(--muted);font-size:17px;max-width:620px}
+.head{margin-bottom:46px}
+.center{text-align:center}.center .sub{margin:0 auto}
+
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .2s,box-shadow .2s}
+.feat:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(17,24,39,.35)}
+.ic{width:46px;height:46px;border-radius:13px;background:var(--mint);color:var(--brandDark);display:grid;place-items:center;margin-bottom:16px}
+.ic svg{width:22px;height:22px}
+.feat h3{font-size:18px;font-weight:700;letter-spacing:-.2px;margin-bottom:6px}
+.feat p{color:var(--muted);font-size:15px}
+.feat.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;background:linear-gradient(135deg,#fff 0%,#F0FBF6 100%)}
+
+/* channels */
+.channels{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:38px 0}
+.channels .wrap{display:flex;align-items:center;justify-content:center;gap:16px 40px;flex-wrap:wrap}
+.channels p{color:var(--muted);font-size:14px;font-weight:600}
+.ch{display:flex;align-items:center;gap:9px;font-weight:700;font-size:17px;color:var(--ink2)}
+.ch i{width:12px;height:12px;border-radius:4px}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:s}
+.step{position:relative;padding:28px;border-radius:18px;background:var(--card);border:1px solid var(--line)}
+.step:before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ink);color:#fff;font-weight:800;margin-bottom:16px}
+.step h3{font-size:18px;margin-bottom:6px}
+.step p{color:var(--muted);font-size:15px}
+
+/* download */
+.dl{background:linear-gradient(160deg,#0B1A16,#0E2A22);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.dl:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(52,211,153,.25),transparent 65%)}
+.dl h2{color:#fff}
+.dl .sub{color:#C9D6D1}
+.plats{display:grid;gap:12px;position:relative;z-index:1}
+.plat{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px 18px;transition:background .2s,border-color .2s}
+.plat:hover{background:rgba(255,255,255,.1);border-color:rgba(110,231,183,.5)}
+.plat .pi{width:46px;height:46px;border-radius:12px;background:rgba(110,231,183,.14);display:grid;place-items:center;color:#6EE7B7;flex:none}
+.plat .pi svg{width:24px;height:24px}
+.plat div{flex:1}
+.plat b{display:block;font-size:16px}
+.plat small{color:#9FB8B0;font-size:13.5px}
+.plat .go{font-weight:700;font-size:14px;color:#6EE7B7;white-space:nowrap}
+
+/* security */
+.sec{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sec div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.sec b{display:block;margin-bottom:4px}
+.sec span{color:var(--muted);font-size:14px}
+
+footer{padding:40px 0 50px;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid var(--line);padding-top:28px}
+footer a:hover{color:var(--ink)}
+.flinks{display:flex;gap:22px;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.preview{transform:none}*{scroll-behavior:auto}}
+
+@media(max-width:980px){
+.hero .wrap{grid-template-columns:1fr}.preview{transform:none;max-width:560px}
+.feats{grid-template-columns:1fr 1fr}.feat.wide{grid-column:span 2}
+.dl{grid-template-columns:1fr;padding:38px 26px}.sec{grid-template-columns:1fr 1fr}.links{display:none}}
+@media(max-width:640px){
+.hero{padding:52px 0 64px}section{padding:64px 0}
+.feats,.steps{grid-template-columns:1fr}.feat.wide{grid-column:auto;grid-template-columns:1fr}
+.sec{grid-template-columns:1fr}.pv-grid{grid-template-columns:repeat(3,1fr)}.pv-row{grid-template-columns:1fr}
+.cta .btn{flex:1;justify-content:center}nav .btn-dl{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="SellOrganise home"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 8l9-5 9 5-9 5z" fill="#fff"/><path d="M3 12.5l9 5 9-5M3 17l9 5 9-5" stroke="#D1FAE5" stroke-width="2" stroke-linejoin="round"/></svg></i>SellOrganise</a>
+    <div class="links"><a href="#features">Features</a><a href="#how">How it works</a><a href="#download">Download</a><a href="#safe">Security</a></div>
+    <a class="btn btn-primary" href="https://app.sellorganise.online/">Open app</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="tag"><b></b>For Flipkart, Amazon, Meesho, Etsy &amp; Shopify sellers</span>
+      <h1>Every channel.<br><em>One calm place.</em></h1>
+      <p class="lead">Plan your day, dispatch orders, track returns and RTO, watch stock and see real profit for every seller account — on the web, your PC and your phone.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="https://app.sellorganise.online/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Open web app</a>
+        <a class="btn btn-ghost" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download for PC &amp; Android</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><i style="background:var(--fk)"></i>Flipkart</span>
+        <span class="chip"><i style="background:var(--amz)"></i>Amazon</span>
+        <span class="chip"><i style="background:var(--msh)"></i>Meesho</span>
+        <span class="chip"><i style="background:var(--etsy)"></i>Etsy</span>
+        <span class="chip"><i style="background:var(--shop)"></i>Shopify</span>
+      </div>
+    </div>
+
+    <div class="preview" aria-hidden="true">
+      <div class="pv-top">
+        <div><small>This week · all accounts</small><div class="big">Profit overview</div></div>
+        <span class="pv-pill">Live sync</span>
+      </div>
+      <div class="pv-grid">
+        <div class="pv-card"><div class="l">Orders</div><div class="v">Today</div></div>
+        <div class="pv-card"><div class="l">Ready to ship</div><div class="v" style="color:var(--brand)">Pending</div></div>
+        <div class="pv-card"><div class="l">Returns + RTO</div><div class="v" style="color:#E11D48">Tracked</div></div>
+      </div>
+      <div class="pv-row">
+        <div class="pv-card pv-list">
+          <div class="ttl">Today's plan</div>
+          <div class="it"><span class="done on"></span><span>Dispatch Meesho orders</span><i style="background:var(--msh)"></i></div>
+          <div class="it"><span class="done on"></span><span>Reply to Flipkart returns</span><i style="background:var(--fk)"></i></div>
+          <div class="it"><span class="done"></span><span>Update Amazon stock</span><i style="background:var(--amz)"></i></div>
+          <div class="it"><span class="done"></span><span>New Etsy listing</span><i style="background:var(--etsy)"></i></div>
+        </div>
+        <div class="pv-card bars">
+          <div class="ttl">Sales by account</div>
+          <div class="b"><span>Meesho</span><em style="width:78%;background:var(--msh)"></em></div>
+          <div class="b"><span>Flipkart</span><em style="width:58%;background:var(--fk)"></em></div>
+          <div class="b"><span>Amazon</span><em style="width:40%;background:var(--amz)"></em></div>
+          <div class="b"><span>Shopify</span><em style="width:26%;background:var(--shop)"></em></div>
+          <div class="b"><span>Etsy</span><em style="width:18%;background:var(--etsy)"></em></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="channels"><div class="wrap">
+  <p>All your seller accounts, side by side</p>
+  <span class="ch"><i style="background:var(--fk)"></i>Flipkart</span>
+  <span class="ch"><i style="background:var(--amz)"></i>Amazon</span>
+  <span class="ch"><i style="background:var(--msh)"></i>Meesho</span>
+  <span class="ch"><i style="background:var(--etsy)"></i>Etsy</span>
+  <span class="ch"><i style="background:var(--shop)"></i>Shopify</span>
+</div></div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="head reveal"><div class="eyebrow">Features</div><h2>Everything a multi-account seller needs</h2><p class="sub">Stop switching between five seller panels and ten spreadsheets. SellOrganise keeps the whole business in one place, for the whole team.</p></div>
+    <div class="feats">
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2 2 4-4"/></svg></div><h3>Daily plan</h3><p>Daily and dated tasks for every account, with priorities, owners and overdue alerts.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Orders, returns &amp; RTO</h3><p>One list across channels. See what to ship, what came back and what you lost to RTO.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></div><h3>Stock &amp; costs</h3><p>Products, cost price and stock levels with low-stock warnings before you run out.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div><h3>Real profit</h3><p>Sales, settlements, ads, returns and costs per account, so you see what you really earn.</p></div>
+      <div class="feat wide reveal">
+        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><h3>Seller panels inside the app</h3><p>Log in to each seller panel in the app's own browser, tap <b>Done – analyse</b>, and SellOrganise reads pending orders, shipped, returns and payments for that account.</p></div>
+        <div class="pv-card" style="padding:18px"><div class="ttl">Meesho · BalakBazaar</div>
+          <div class="pv-list"><div class="it"><span>Pending orders</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Ready to ship</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Returns in transit</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Payments due</span><b style="color:var(--brand)">Read ✓</b></div></div></div>
+      </div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h3>Meesho label sorter</h3><p>Drop label PDFs and get one print-ready file per courier and SKU, cropped to 3×5 or 4×6.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0M16 11a3 3 0 100-6M21 20a6 6 0 00-4-5.6"/></svg></div><h3>Team &amp; roles</h3><p>Add staff with Admin or Staff roles, switch access off in one tap, and remove users anytime.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><h3>Updates itself</h3><p>New features arrive with an "Update now" popup. No new downloads, no reinstalling.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head center reveal"><div class="eyebrow">How it works</div><h2>Up and running in minutes</h2></div>
+    <div class="steps">
+      <div class="step reveal"><h3>Get your login</h3><p>The owner adds you from the Team page. You get a welcome email to set your password.</p></div>
+      <div class="step reveal"><h3>Open on any device</h3><p>Use the web app, or install the Windows or Android app. Your data syncs everywhere.</p></div>
+      <div class="step reveal"><h3>Run your day</h3><p>Check today's plan, dispatch orders, sort labels and see profit for every account.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="download" style="padding-top:10px">
+  <div class="wrap">
+    <div class="dl reveal">
+      <div><div class="eyebrow" style="color:#6EE7B7">Download</div><h2>Use it everywhere</h2><p class="sub">One login works on all three. Sign in with your email and password, then the 6-digit code we send you.</p></div>
+      <div class="plats">
+        <a class="plat" href="https://app.sellorganise.online/"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span><div><b>Web app</b><small>Any browser · nothing to install</small></div><span class="go">Open →</span></a>
+        <a class="plat" href="https://github.com/storeplexs-prog/sellorganise/releases/latest/download/SellOrganise-Setup.exe"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><div><b>Windows PC</b><small>SellOrganise-Setup.exe · installs in seconds</small></div><span class="go">Download ↓</span></a>
+        <a class="plat" href="https://github.com/storeplexs-prog/sellorganise/releases/latest/download/SellOrganise.apk"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span><div><b>Android phone</b><small>SellOrganise.apk · allow install when asked</small></div><span class="go">Download ↓</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="safe" style="padding-top:20px">
+  <div class="wrap">
+    <div class="head reveal"><div class="eyebrow">Security</div><h2>Your business data stays yours</h2></div>
+    <div class="sec">
+      <div class="reveal"><b>Email login code</b><span>Every login needs a 6-digit code sent to your email.</span></div>
+      <div class="reveal"><b>Invite only</b><span>No public sign-up. Only people the owner adds can log in.</span></div>
+      <div class="reveal"><b>Role-based access</b><span>Admins manage the team; staff see only what they need.</span></div>
+      <div class="reveal"><b>Files stay on device</b><span>Label PDFs are sorted on your device and never uploaded.</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> SellOrganise</span>
+    <div class="flinks"><a href="https://app.sellorganise.online/">Web app</a><a href="#download">Download</a><a href="mailto:support@sellorganise.online">support@sellorganise.online</a></div>
+  </div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
