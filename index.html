@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SellOrganise · Run every seller account from one place</title>
-<meta name="description" content="SellOrganise is one app for marketplace sellers: daily plan, orders and RTO, stock, profit, seller panel analysis and Meesho label sorting for Flipkart, Amazon, Meesho, Etsy and Shopify. Works on web, Windows and Android.">
+<meta name="description" content="SellOrganise is one app for marketplace sellers: daily plan, orders and RTO, inventory management (IMS), profit, seller panel analysis and Meesho label sorting for Flipkart, Amazon, Meesho, Etsy and Shopify. Works on web, Windows and Android.">
 <meta property="og:title" content="SellOrganise">
 <meta property="og:description" content="Every channel. One calm place. Orders, stock, profit and labels for Flipkart, Amazon, Meesho, Etsy and Shopify.">
-<meta name="theme-color" content="#065F46">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23059669'/%3E%3Cpath d='M9 12l7-4 7 4-7 4z' fill='%23fff'/%3E%3Cpath d='M9 16l7 4 7-4M9 20l7 4 7-4' fill='none' stroke='%23D1FAE5' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#3730A3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%234F46E5'/%3E%3Cpath d='M9 12l7-4 7 4-7 4z' fill='%23fff'/%3E%3Cpath d='M9 16l7 4 7-4M9 20l7 4 7-4' fill='none' stroke='%23E6E7FF' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#111827;--ink2:#1F2937;--muted:#6B7280;--bg:#F6F6F2;--card:#fff;--line:#E7E5E0;--brand:#059669;--brandDark:#065F46;--mint:#D1FAE5;
+:root{--ink:#0F1230;--ink2:#1B1F4B;--muted:#686D8C;--bg:#F4F5FB;--card:#fff;--line:#E4E6F1;--brand:#4F46E5;--brandDark:#3730A3;--mint:#E6E7FF;
 --fk:#2874F0;--amz:#FF9900;--msh:#E2367E;--etsy:#F1641E;--shop:#5E8E3E}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -22,52 +22,52 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
 .btn{display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s,background .15s;white-space:nowrap}
 .btn:hover{transform:translateY(-1px)}
-.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 24px -8px rgba(5,150,105,.6)}
-.btn-primary:hover{background:#047857}
+.btn-primary{background:linear-gradient(135deg,#4F46E5,#7C3AED);color:#fff;box-shadow:0 8px 24px -8px rgba(79,70,229,.65)}
+.btn-primary:hover{box-shadow:0 14px 30px -8px rgba(124,58,237,.7)}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18)}
 .btn-dark{background:var(--ink);color:#fff}
 .btn svg{width:18px;height:18px}
 :focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(11,26,22,.82);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+nav{position:sticky;top:0;z-index:20;background:rgba(15,18,48,.82);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:#fff;letter-spacing:-.2px}
 .logo i{width:32px;height:32px;border-radius:9px;background:var(--brand);display:grid;place-items:center}
-.links{display:flex;gap:28px;color:#C9D6D1;font-size:14.5px;font-weight:500}
+.links{display:flex;gap:28px;color:#C7CAE8;font-size:14.5px;font-weight:500}
 .links a:hover{color:#fff}
 nav .btn{height:40px;padding:0 16px;font-size:14px}
 
 /* hero */
-.hero{background:radial-gradient(1100px 520px at 78% -10%,rgba(16,185,129,.28),transparent 60%),radial-gradient(800px 400px at -10% 110%,rgba(5,150,105,.25),transparent 60%),linear-gradient(160deg,#0B1A16 0%,#0E2A22 55%,#0B1A16 100%);color:#fff;padding:78px 0 96px;position:relative;overflow:hidden}
+.hero{background:radial-gradient(1100px 520px at 78% -10%,rgba(124,58,237,.38),transparent 60%),radial-gradient(800px 400px at -10% 110%,rgba(79,70,229,.3),transparent 60%),linear-gradient(160deg,#0F1230 0%,#232063 55%,#0F1230 100%);color:#fff;padding:78px 0 96px;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
-.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(209,250,229,.1);border:1px solid rgba(209,250,229,.22);color:#A7F3D0;font-size:13px;font-weight:600;margin-bottom:22px}
-.tag b{width:7px;height:7px;border-radius:50%;background:#34D399;box-shadow:0 0 0 4px rgba(52,211,153,.2)}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(199,210,254,.1);border:1px solid rgba(199,210,254,.22);color:#C7D2FE;font-size:13px;font-weight:600;margin-bottom:22px}
+.tag b{width:7px;height:7px;border-radius:50%;background:#22D3EE;box-shadow:0 0 0 4px rgba(34,211,238,.2)}
 h1{font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-1.8px;font-weight:800}
-h1 em{font-style:normal;background:linear-gradient(90deg,#6EE7B7,#34D399);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p.lead{font-size:18px;color:#C9D6D1;margin:22px 0 30px;max-width:520px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#67E8F9,#22D3EE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:18px;color:#C7CAE8;margin:22px 0 30px;max-width:520px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
-.chip{display:flex;align-items:center;gap:7px;font-size:13px;color:#D7E3DF;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.chip{display:flex;align-items:center;gap:7px;font-size:13px;color:#DADCF5;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
 .chip i{width:8px;height:8px;border-radius:50%}
 
 /* app preview */
-.preview{background:#F6F6F2;border-radius:20px;padding:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);transform:perspective(1400px) rotateY(-7deg) rotateX(3deg);color:var(--ink)}
-.pv-top{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#0B1A16,#0E3328);border-radius:14px;padding:16px 18px;color:#fff}
-.pv-top small{color:#9FB8B0;font-size:11.5px}
-.pv-top .big{font-size:24px;font-weight:800;color:#6EE7B7;letter-spacing:-.5px}
-.pv-pill{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(110,231,183,.15);color:#6EE7B7}
+.preview{background:#F4F5FB;border-radius:20px;padding:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);transform:perspective(1400px) rotateY(-7deg) rotateX(3deg);color:var(--ink)}
+.pv-top{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#0F1230,#2A2270);border-radius:14px;padding:16px 18px;color:#fff}
+.pv-top small{color:#A5A9D6;font-size:11.5px}
+.pv-top .big{font-size:24px;font-weight:800;color:#67E8F9;letter-spacing:-.5px}
+.pv-pill{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(103,232,249,.15);color:#67E8F9}
 .pv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
 .pv-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px}
 .pv-card .l{font-size:11px;color:var(--muted);font-weight:500}
 .pv-card .v{font-size:19px;font-weight:800;letter-spacing:-.4px}
 .pv-row{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;margin-top:10px}
-.pv-list .it{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid #F0EEE9;font-size:12.5px}
+.pv-list .it{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid #EEF0F7;font-size:12.5px}
 .pv-list .it:last-child{border:0}
 .pv-list .it i{width:9px;height:9px;border-radius:3px}
 .pv-list .it span{flex:1}
 .pv-list .it b{font-size:12px}
-.pv-list .it .done{width:16px;height:16px;border-radius:5px;border:2px solid #CBD5D1;flex:none}
+.pv-list .it .done{width:16px;height:16px;border-radius:5px;border:2px solid #CBD0E6;flex:none}
 .pv-list .it .done.on{background:var(--brand);border-color:var(--brand)}
 .bars .b{display:flex;align-items:center;gap:8px;font-size:11.5px;margin:7px 0}
 .bars .b span{width:58px;color:var(--muted)}
@@ -84,12 +84,12 @@ h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;letter-spacing:-1px;font-we
 
 .feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .feat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;transition:transform .2s,box-shadow .2s}
-.feat:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(17,24,39,.35)}
+.feat:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(35,42,107,.35)}
 .ic{width:46px;height:46px;border-radius:13px;background:var(--mint);color:var(--brandDark);display:grid;place-items:center;margin-bottom:16px}
 .ic svg{width:22px;height:22px}
 .feat h3{font-size:18px;font-weight:700;letter-spacing:-.2px;margin-bottom:6px}
 .feat p{color:var(--muted);font-size:15px}
-.feat.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;background:linear-gradient(135deg,#fff 0%,#F0FBF6 100%)}
+.feat.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;background:linear-gradient(135deg,#fff 0%,#EEF0FF 100%)}
 
 /* channels */
 .channels{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:38px 0}
@@ -106,19 +106,19 @@ h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;letter-spacing:-1px;font-we
 .step p{color:var(--muted);font-size:15px}
 
 /* download */
-.dl{background:linear-gradient(160deg,#0B1A16,#0E2A22);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;position:relative;overflow:hidden}
-.dl:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(52,211,153,.25),transparent 65%)}
+.dl{background:linear-gradient(160deg,#0F1230,#232063);color:#fff;border-radius:28px;padding:56px;display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.dl:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(34,211,238,.25),transparent 65%)}
 .dl h2{color:#fff}
-.dl .sub{color:#C9D6D1}
+.dl .sub{color:#C7CAE8}
 .plats{display:grid;gap:12px;position:relative;z-index:1}
 .plat{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:16px 18px;transition:background .2s,border-color .2s}
-.plat:hover{background:rgba(255,255,255,.1);border-color:rgba(110,231,183,.5)}
-.plat .pi{width:46px;height:46px;border-radius:12px;background:rgba(110,231,183,.14);display:grid;place-items:center;color:#6EE7B7;flex:none}
+.plat:hover{background:rgba(255,255,255,.1);border-color:rgba(103,232,249,.5)}
+.plat .pi{width:46px;height:46px;border-radius:12px;background:rgba(103,232,249,.14);display:grid;place-items:center;color:#67E8F9;flex:none}
 .plat .pi svg{width:24px;height:24px}
 .plat div{flex:1}
 .plat b{display:block;font-size:16px}
-.plat small{color:#9FB8B0;font-size:13.5px}
-.plat .go{font-weight:700;font-size:14px;color:#6EE7B7;white-space:nowrap}
+.plat small{color:#A5A9D6;font-size:13.5px}
+.plat .go{font-weight:700;font-size:14px;color:#67E8F9;white-space:nowrap}
 
 /* security */
 .sec{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -131,14 +131,28 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;
 footer a:hover{color:var(--ink)}
 .flinks{display:flex;gap:22px;flex-wrap:wrap}
 
+@keyframes rise{from{opacity:0;translate:0 22px}to{opacity:1;translate:0 0}}
+@keyframes float{50%{translate:0 -10px}}
+@keyframes grow{from{transform:scaleX(0)}}
+.hero .wrap>*{animation:rise .7s ease both}
+.preview{animation:rise .8s .15s ease both,float 7s 1s ease-in-out infinite!important}
+.bars .b em{transform-origin:left;animation:grow 1.2s .5s ease both}
+.ims{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+.ims ul{list-style:none;padding:0;margin-top:22px;display:grid;gap:12px}
+.ims li{color:var(--muted);font-size:15px}.ims li b{display:block;color:var(--ink);font-size:16px}
+.tbl{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 24px 50px -30px rgba(35,42,107,.45);overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;font-size:13.5px}
+.tbl th{text-align:left;color:var(--muted);font-weight:600;padding:8px 6px;border-bottom:1px solid var(--line)}
+.tbl td{padding:11px 6px;border-bottom:1px solid #EEF0F7;font-weight:600}
+.tbl small{display:block;color:var(--muted);margin-top:12px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.preview{transform:none}*{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.hero .wrap>*,.preview,.bars .b em{animation:none!important}.reveal{opacity:1;transform:none;transition:none}.preview{transform:none}*{scroll-behavior:auto}}
 
 @media(max-width:980px){
 .hero .wrap{grid-template-columns:1fr}.preview{transform:none;max-width:560px}
 .feats{grid-template-columns:1fr 1fr}.feat.wide{grid-column:span 2}
-.dl{grid-template-columns:1fr;padding:38px 26px}.sec{grid-template-columns:1fr 1fr}.links{display:none}}
+.ims{grid-template-columns:1fr}.dl{grid-template-columns:1fr;padding:38px 26px}.sec{grid-template-columns:1fr 1fr}.links{display:none}}
 @media(max-width:640px){
 .hero{padding:52px 0 64px}section{padding:64px 0}
 .feats,.steps{grid-template-columns:1fr}.feat.wide{grid-column:auto;grid-template-columns:1fr}
@@ -150,8 +164,8 @@ footer a:hover{color:var(--ink)}
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="SellOrganise home"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 8l9-5 9 5-9 5z" fill="#fff"/><path d="M3 12.5l9 5 9-5M3 17l9 5 9-5" stroke="#D1FAE5" stroke-width="2" stroke-linejoin="round"/></svg></i>SellOrganise</a>
-    <div class="links"><a href="#features">Features</a><a href="#how">How it works</a><a href="#download">Download</a><a href="#safe">Security</a></div>
+    <a class="logo" href="#top" aria-label="SellOrganise home"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 8l9-5 9 5-9 5z" fill="#fff"/><path d="M3 12.5l9 5 9-5M3 17l9 5 9-5" stroke="#E6E7FF" stroke-width="2" stroke-linejoin="round"/></svg></i>SellOrganise</a>
+    <div class="links"><a href="#features">Features</a><a href="#ims">Inventory</a><a href="#how">How it works</a><a href="#download">Download</a><a href="#safe">Security</a></div>
     <a class="btn btn-primary" href="https://app.sellorganise.online/">Open app</a>
   </div>
 </nav>
@@ -161,7 +175,7 @@ footer a:hover{color:var(--ink)}
     <div>
       <span class="tag"><b></b>For Flipkart, Amazon, Meesho, Etsy &amp; Shopify sellers</span>
       <h1>Every channel.<br><em>One calm place.</em></h1>
-      <p class="lead">Plan your day, dispatch orders, track returns and RTO, watch stock and see real profit for every seller account — on the web, your PC and your phone.</p>
+      <p class="lead">Plan your day, dispatch orders, track returns and RTO, manage inventory and see real profit for every seller account — on the web, your PC and your phone.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://app.sellorganise.online/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Open web app</a>
         <a class="btn btn-ghost" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download for PC &amp; Android</a>
@@ -221,10 +235,10 @@ footer a:hover{color:var(--ink)}
     <div class="feats">
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2 2 4-4"/></svg></div><h3>Daily plan</h3><p>Daily and dated tasks for every account, with priorities, owners and overdue alerts.</p></div>
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Orders, returns &amp; RTO</h3><p>One list across channels. See what to ship, what came back and what you lost to RTO.</p></div>
-      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></div><h3>Stock &amp; costs</h3><p>Products, cost price and stock levels with low-stock warnings before you run out.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></div><h3>Inventory (IMS)</h3><p>Master SKUs, channel SKU links, stock by shelf, kits and reports, with low-stock warnings.</p></div>
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div><h3>Real profit</h3><p>Sales, settlements, ads, returns and costs per account, so you see what you really earn.</p></div>
       <div class="feat wide reveal">
-        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><h3>Seller panels inside the app</h3><p>Log in to each seller panel in the app's own browser, tap <b>Done – analyse</b>, and SellOrganise reads pending orders, shipped, returns and payments for that account.</p></div>
+        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><h3>Seller panels inside the app</h3><p>Open each seller panel in the app's own browser. On Meesho, tap <b>Done – analyse</b> and SellOrganise reads pending orders, shipped, returns and payments.</p></div>
         <div class="pv-card" style="padding:18px"><div class="ttl">Meesho · BalakBazaar</div>
           <div class="pv-list"><div class="it"><span>Pending orders</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Ready to ship</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Returns in transit</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Payments due</span><b style="color:var(--brand)">Read ✓</b></div></div></div>
       </div>
@@ -232,6 +246,24 @@ footer a:hover{color:var(--ink)}
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0M16 11a3 3 0 100-6M21 20a6 6 0 00-4-5.6"/></svg></div><h3>Team &amp; roles</h3><p>Add staff with Admin or Staff roles, switch access off in one tap, and remove users anytime.</p></div>
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><h3>Updates itself</h3><p>New features arrive with an "Update now" popup. No new downloads, no reinstalling.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="ims" style="padding-top:0">
+  <div class="wrap ims">
+    <div class="reveal"><div class="eyebrow">Inventory management</div><h2>One stock count for every SKU</h2><p class="sub">Keep your master SKUs in one place and link each channel's SKU to them.</p>
+      <ul>
+        <li><b>Update by hand or Excel</b>Add, remove, replace and move stock. Every change is logged.</li>
+        <li><b>Shelves, kits and bundles</b>See which shelf holds what, and record kit production.</li>
+        <li><b>Channel SKU links</b>Connect marketplace SKUs to your master SKU, one by one or by sheet.</li>
+        <li><b>Reports and downloads</b>Available, blocked and total stock, with Excel export.</li>
+      </ul></div>
+    <div class="tbl reveal" aria-label="Example inventory table"><table>
+      <tr><th>Master SKU</th><th>Shelf</th><th>Available</th><th>Blocked</th><th>Total</th></tr>
+      <tr><td>SKU-001</td><td>A1</td><td>120</td><td>6</td><td>126</td></tr>
+      <tr><td>SKU-002</td><td>A2</td><td>48</td><td>0</td><td>48</td></tr>
+      <tr><td>KIT-003</td><td>B1</td><td>15</td><td>2</td><td>17</td></tr>
+    </table><small>Sample data</small></div>
   </div>
 </section>
 
@@ -249,7 +281,7 @@ footer a:hover{color:var(--ink)}
 <section id="download" style="padding-top:10px">
   <div class="wrap">
     <div class="dl reveal">
-      <div><div class="eyebrow" style="color:#6EE7B7">Download</div><h2>Use it everywhere</h2><p class="sub">One login works on all three. Sign in with your email and password, then the 6-digit code we send you.</p></div>
+      <div><div class="eyebrow" style="color:#67E8F9">Download</div><h2>Use it everywhere</h2><p class="sub">One login works on all three. Sign in with your email and password, then the 6-digit code we send you.</p></div>
       <div class="plats">
         <a class="plat" href="https://app.sellorganise.online/"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span><div><b>Web app</b><small>Any browser · nothing to install</small></div><span class="go">Open →</span></a>
         <a class="plat" href="https://github.com/storeplexs-prog/sellorganise/releases/latest/download/SellOrganise-Setup.exe"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><div><b>Windows PC</b><small>SellOrganise-Setup.exe · installs in seconds</small></div><span class="go">Download ↓</span></a>
