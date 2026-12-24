@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>SellOrganise · Run every seller account from one place</title>
-<meta name="description" content="SellOrganise is one app for marketplace sellers: daily plan, orders and RTO, inventory management (IMS), profit, seller panel analysis and Meesho label sorting for Flipkart, Amazon, Meesho, Etsy and Shopify. Works on web, Windows and Android.">
+<meta name="description" content="SellOrganise is one app for marketplace sellers: shipments, picklists, manifests, scan and pack, auto processor, returns, inventory and Meesho label sorting for Flipkart, Amazon, Meesho, Etsy and Shopify. Works on web, Windows and Android.">
 <meta property="og:title" content="SellOrganise">
-<meta property="og:description" content="Every channel. One calm place. Orders, stock, profit and labels for Flipkart, Amazon, Meesho, Etsy and Shopify.">
+<meta property="og:description" content="Every channel. One calm place. Orders, returns, stock and labels for Flipkart, Amazon, Meesho, Etsy and Shopify.">
 <meta name="theme-color" content="#3730A3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%234F46E5'/%3E%3Cpath d='M9 12l7-4 7 4-7 4z' fill='%23fff'/%3E%3Cpath d='M9 16l7 4 7-4M9 20l7 4 7-4' fill='none' stroke='%23E6E7FF' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -175,7 +175,7 @@ footer a:hover{color:var(--ink)}
     <div>
       <span class="tag"><b></b>For Flipkart, Amazon, Meesho, Etsy &amp; Shopify sellers</span>
       <h1>Every channel.<br><em>One calm place.</em></h1>
-      <p class="lead">Plan your day, dispatch orders, track returns and RTO, manage inventory and see real profit for every seller account — on the web, your PC and your phone.</p>
+      <p class="lead">Process orders, pack by scanning, receive returns and keep stock right for every seller account — on the web, your PC and your phone.</p>
       <div class="cta">
         <a class="btn btn-primary" href="https://app.sellorganise.online/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Open web app</a>
         <a class="btn btn-ghost" href="#download"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download for PC &amp; Android</a>
@@ -191,8 +191,8 @@ footer a:hover{color:var(--ink)}
 
     <div class="preview" aria-hidden="true">
       <div class="pv-top">
-        <div><small>This week · all accounts</small><div class="big">Profit overview</div></div>
-        <span class="pv-pill">Live sync</span>
+        <div><small>Today · all accounts</small><div class="big">Dashboard</div></div>
+        <span class="pv-pill">Live stock</span>
       </div>
       <div class="pv-grid">
         <div class="pv-card"><div class="l">Orders</div><div class="v">Today</div></div>
@@ -201,14 +201,14 @@ footer a:hover{color:var(--ink)}
       </div>
       <div class="pv-row">
         <div class="pv-card pv-list">
-          <div class="ttl">Today's plan</div>
-          <div class="it"><span class="done on"></span><span>Dispatch Meesho orders</span><i style="background:var(--msh)"></i></div>
-          <div class="it"><span class="done on"></span><span>Reply to Flipkart returns</span><i style="background:var(--fk)"></i></div>
-          <div class="it"><span class="done"></span><span>Update Amazon stock</span><i style="background:var(--amz)"></i></div>
-          <div class="it"><span class="done"></span><span>New Etsy listing</span><i style="background:var(--etsy)"></i></div>
+          <div class="ttl">Shipment stages</div>
+          <div class="it"><span class="done on"></span><span>New</span><i style="background:var(--msh)"></i></div>
+          <div class="it"><span class="done on"></span><span>Picked</span><i style="background:var(--fk)"></i></div>
+          <div class="it"><span class="done"></span><span>Ready to ship</span><i style="background:var(--amz)"></i></div>
+          <div class="it"><span class="done"></span><span>Manifest</span><i style="background:var(--etsy)"></i></div>
         </div>
         <div class="pv-card bars">
-          <div class="ttl">Sales by account</div>
+          <div class="ttl">Orders by channel</div>
           <div class="b"><span>Meesho</span><em style="width:78%;background:var(--msh)"></em></div>
           <div class="b"><span>Flipkart</span><em style="width:58%;background:var(--fk)"></em></div>
           <div class="b"><span>Amazon</span><em style="width:40%;background:var(--amz)"></em></div>
@@ -233,15 +233,16 @@ footer a:hover{color:var(--ink)}
   <div class="wrap">
     <div class="head reveal"><div class="eyebrow">Features</div><h2>Everything a multi-account seller needs</h2><p class="sub">Stop switching between five seller panels and ten spreadsheets. SellOrganise keeps the whole business in one place, for the whole team.</p></div>
     <div class="feats">
-      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2 2 4-4"/></svg></div><h3>Daily plan</h3><p>Daily and dated tasks for every account, with priorities, owners and overdue alerts.</p></div>
-      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Orders, returns &amp; RTO</h3><p>One list across channels. See what to ship, what came back and what you lost to RTO.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M8 2v4M16 2v4M3 10h18M8 15l2 2 4-4"/></svg></div><h3>Shipments</h3><p>Take orders from New to Picked, Ready to ship, Manifest and Dispatched, with picklists and courier manifest sheets.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></div><h3>Returns &amp; RTO</h3><p>Scan an order ID to receive a return, mark damaged pieces and note raised claims.</p></div>
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></div><h3>Inventory (IMS)</h3><p>Master SKUs, channel SKU links, stock by shelf, kits and reports, with low-stock warnings.</p></div>
-      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div><h3>Real profit</h3><p>Sales, settlements, ads, returns and costs per account, so you see what you really earn.</p></div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></svg></div><h3>Dashboard &amp; reports</h3><p>Today's revenue and orders, top SKUs, low stock, and Excel reports for sales, dispatch and returns.</p></div>
       <div class="feat wide reveal">
-        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></div><h3>Seller panels inside the app</h3><p>Open each seller panel in the app's own browser. On Meesho, tap <b>Done – analyse</b> and SellOrganise reads pending orders, shipped, returns and payments.</p></div>
-        <div class="pv-card" style="padding:18px"><div class="ttl">Meesho · BalakBazaar</div>
-          <div class="pv-list"><div class="it"><span>Pending orders</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Ready to ship</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Returns in transit</span><b style="color:var(--brand)">Read ✓</b></div><div class="it"><span>Payments due</span><b style="color:var(--brand)">Read ✓</b></div></div></div>
+        <div><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4l14 8-14 8z"/></svg></div><h3>Auto processor</h3><p>While the app is open, new orders with enough stock go onto a picklist by themselves. You can also have them marked picked or packed. It updates the app, not the marketplace.</p></div>
+        <div class="pv-card" style="padding:18px"><div class="ttl">Auto processor</div>
+          <div class="pv-list"><div class="it"><span>Check SKU link</span><b style="color:var(--brand)">✓</b></div><div class="it"><span>Check stock</span><b style="color:var(--brand)">✓</b></div><div class="it"><span>Make picklist</span><b style="color:var(--brand)">✓</b></div><div class="it"><span>Mark packed</span><b style="color:var(--brand)">Optional</b></div></div></div>
       </div>
+      <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h3M17 4h3v3M20 17v3h-3M7 20H4v-3M7 8v8M11 8v8M15 8v8"/></svg></div><h3>Scan &amp; pack</h3><p>Scan the order to pack it, or verify each SKU so the wrong item does not go out.</p></div>
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12l-8 8-9-9V3h8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><h3>Meesho label sorter</h3><p>Drop label PDFs and get one print-ready file per courier and SKU, cropped to 3×5 or 4×6.</p></div>
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="8" r="3"/><path d="M3 20a6 6 0 0112 0M16 11a3 3 0 100-6M21 20a6 6 0 00-4-5.6"/></svg></div><h3>Team &amp; roles</h3><p>Add staff with Admin or Staff roles, switch access off in one tap, and remove users anytime.</p></div>
       <div class="feat reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></div><h3>Updates itself</h3><p>New features arrive with an "Update now" popup. No new downloads, no reinstalling.</p></div>
@@ -273,7 +274,7 @@ footer a:hover{color:var(--ink)}
     <div class="steps">
       <div class="step reveal"><h3>Get your login</h3><p>The owner adds you from the Team page. You get a welcome email to set your password.</p></div>
       <div class="step reveal"><h3>Open on any device</h3><p>Use the web app, or install the Windows or Android app. Your data syncs everywhere.</p></div>
-      <div class="step reveal"><h3>Run your day</h3><p>Check today's plan, dispatch orders, sort labels and see profit for every account.</p></div>
+      <div class="step reveal"><h3>Run your day</h3><p>Process shipments, scan and pack, sort labels and check stock for every account.</p></div>
     </div>
   </div>
 </section>
