@@ -7,13 +7,13 @@
 <meta name="description" content="SellOrganise is one app for marketplace sellers: shipments, picklists, manifests, scan and pack, auto processor, returns, inventory and Meesho label sorting for Flipkart, Amazon, Meesho, Etsy and Shopify. Works on web, Windows and Android.">
 <meta property="og:title" content="SellOrganise">
 <meta property="og:description" content="Every channel. One calm place. Orders, returns, stock and labels for Flipkart, Amazon, Meesho, Etsy and Shopify.">
-<meta name="theme-color" content="#1B429F">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231E5EFF'/%3E%3Cpath d='M9 12l7-4 7 4-7 4z' fill='%23fff'/%3E%3Cpath d='M9 16l7 4 7-4M9 20l7 4 7-4' fill='none' stroke='%23EAF1FF' stroke-width='2' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#3A30B0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22360%22%20viewBox%3D%220%200%20360%20360%22%3E%3Ctitle%3Esellorganise%3C/title%3E%3Crect%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2278%22%20fill%3D%22%234338CA%22/%3E%3Cg%20transform%3D%22translate%28180%20180%29%20scale%281.14%29%20translate%28-180%20-180%29%22%20fill%3D%22%23A5A0FF%22%3E%0A%3Cpath%20d%3D%22M172%2045%20Q180%2041%20188%2045%20L223%2062%20167%2090%20Q164%2092%20164%2096%20V104%20Q164%20108%20168%20110%20L184%20118%20Q191%20121%20191%20115%20V102%20L246%2074%20290%2096%20Q304%20103%20290%20110%20L188%20161%20Q180%20165%20172%20161%20L70%20110%20Q56%20103%2070%2096Z%22/%3E%0A%3Cpath%20fill%3D%22white%22%20d%3D%22M55%20126%20Q55%20113%2067%20119%20L161%20166%20Q173%20172%20173%20185%20V207%20L98%20169%20Q90%20165%2090%20174%20Q90%20181%2096%20184%20L162%20217%20Q173%20223%20173%20235%20V303%20Q173%20315%20162%20310%20L66%20262%20Q55%20256%2055%20243%20V215%20L129%20252%20Q138%20257%20138%20247%20Q138%20241%20132%20238%20L66%20205%20Q55%20199%2055%20186Z%22/%3E%0A%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M187%20185%20Q187%20172%20199%20166%20L293%20119%20Q305%20113%20305%20126%20V243%20Q305%20256%20294%20262%20L198%20310%20Q187%20315%20187%20303Z%20M218%20205%20Q218%20195%20227%20190%20L265%20171%20Q274%20166%20274%20176%20V225%20Q274%20234%20265%20239%20L227%20258%20Q218%20263%20218%20253Z%22/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#0F172A;--ink2:#1E293B;--muted:#64748B;--bg:#F7F8FA;--card:#fff;--line:#E4E7EC;--brand:#2458D3;--brandDark:#1B429F;--mint:#EEF3FD;
+:root{--ink:#1A1B3A;--ink2:#2B2D5C;--muted:#61627A;--bg:#FAFAFB;--card:#fff;--line:#E9EAEF;--brand:#4338CA;--brandDark:#3A30B0;--mint:#ECEBFF;
 --fk:#2874F0;--amz:#FF9900;--msh:#E2367E;--etsy:#F1641E;--shop:#5E8E3E}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -22,47 +22,47 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
 .btn{display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 22px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .15s,background .15s;white-space:nowrap}
 .btn:hover{transform:translateY(-1px)}
-.btn-primary{background:linear-gradient(135deg,#2458D3,#1B429F);color:#fff;box-shadow:0 8px 24px -8px rgba(30,94,255,.65)}
-.btn-primary:hover{box-shadow:0 14px 30px -8px rgba(26,79,214,.7)}
+.btn-primary{background:linear-gradient(135deg,#4338CA,#3A30B0);color:#fff;box-shadow:0 8px 24px -8px rgba(67,56,202,.65)}
+.btn-primary:hover{box-shadow:0 14px 30px -8px rgba(58,48,176,.7)}
 .btn-ghost{background:rgba(255,255,255,.08);color:#fff;border:1px solid rgba(255,255,255,.18)}
 .btn-dark{background:var(--ink);color:#fff}
 .btn svg{width:18px;height:18px}
 :focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
 
 /* nav */
-nav{position:sticky;top:0;z-index:20;background:rgba(15,23,42,.82);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+nav{position:sticky;top:0;z-index:20;background:rgba(26,27,58,.82);backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
 .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;color:#fff;letter-spacing:-.2px}
 .logo i{width:32px;height:32px;border-radius:9px;background:var(--brand);display:grid;place-items:center}
-.links{display:flex;gap:28px;color:#C3CEE3;font-size:14.5px;font-weight:500}
+.links{display:flex;gap:28px;color:#C9CAE8;font-size:14.5px;font-weight:500}
 .links a:hover{color:#fff}
 nav .btn{height:40px;padding:0 16px;font-size:14px}
 
 /* hero */
-.hero{background:radial-gradient(1100px 520px at 78% -10%,rgba(26,79,214,.38),transparent 60%),radial-gradient(800px 400px at -10% 110%,rgba(30,94,255,.3),transparent 60%),linear-gradient(160deg,#0F172A 0%,#1D3461 55%,#0F172A 100%);color:#fff;padding:78px 0 96px;position:relative;overflow:hidden}
+.hero{background:radial-gradient(1100px 520px at 78% -10%,rgba(58,48,176,.38),transparent 60%),radial-gradient(800px 400px at -10% 110%,rgba(67,56,202,.3),transparent 60%),linear-gradient(160deg,#1A1B3A 0%,#2B2870 55%,#1A1B3A 100%);color:#fff;padding:78px 0 96px;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:56px;align-items:center}
-.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(199,216,255,.1);border:1px solid rgba(199,216,255,.22);color:#C7D8FF;font-size:13px;font-weight:600;margin-bottom:22px}
-.tag b{width:7px;height:7px;border-radius:50%;background:#5B8CFF;box-shadow:0 0 0 4px rgba(91,140,255,.2)}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border-radius:999px;background:rgba(214,212,255,.1);border:1px solid rgba(214,212,255,.22);color:#D6D4FF;font-size:13px;font-weight:600;margin-bottom:22px}
+.tag b{width:7px;height:7px;border-radius:50%;background:#4F46D8;box-shadow:0 0 0 4px rgba(79,70,216,.2)}
 h1{font-size:clamp(40px,5.6vw,64px);line-height:1.04;letter-spacing:-1.8px;font-weight:800}
-h1 em{font-style:normal;background:linear-gradient(90deg,#7FA7FF,#5B8CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero p.lead{font-size:18px;color:#C3CEE3;margin:22px 0 30px;max-width:520px}
+h1 em{font-style:normal;background:linear-gradient(90deg,#A5A0FF,#4F46D8);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:18px;color:#C9CAE8;margin:22px 0 30px;max-width:520px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:34px}
-.chip{display:flex;align-items:center;gap:7px;font-size:13px;color:#DCE4F3;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
+.chip{display:flex;align-items:center;gap:7px;font-size:13px;color:#E3E2F6;padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1)}
 .chip i{width:8px;height:8px;border-radius:50%}
 
 /* app preview */
-.preview{background:#F7F8FA;border-radius:12px;padding:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);transform:perspective(1400px) rotateY(-7deg) rotateX(3deg);color:var(--ink)}
-.pv-top{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#0F172A,#1D3461);border-radius:10px;padding:16px 18px;color:#fff}
-.pv-top small{color:#9AA9C4;font-size:11.5px}
-.pv-top .big{font-size:24px;font-weight:800;color:#7FA7FF;letter-spacing:-.5px}
-.pv-pill{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(127,167,255,.15);color:#7FA7FF}
+.preview{background:#FAFAFB;border-radius:12px;padding:14px;box-shadow:0 40px 80px -30px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.08);transform:perspective(1400px) rotateY(-7deg) rotateX(3deg);color:var(--ink)}
+.pv-top{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#1A1B3A,#2B2870);border-radius:10px;padding:16px 18px;color:#fff}
+.pv-top small{color:#A7A8CB;font-size:11.5px}
+.pv-top .big{font-size:24px;font-weight:800;color:#A5A0FF;letter-spacing:-.5px}
+.pv-pill{font-size:11px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(165,160,255,.15);color:#A5A0FF}
 .pv-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
 .pv-card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 12px}
 .pv-card .l{font-size:11px;color:var(--muted);font-weight:500}
 .pv-card .v{font-size:19px;font-weight:800;letter-spacing:-.4px}
 .pv-row{display:grid;grid-template-columns:1.3fr 1fr;gap:10px;margin-top:10px}
-.pv-list .it{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid #EEF1F6;font-size:12.5px}
+.pv-list .it{display:flex;align-items:center;gap:9px;padding:7px 0;border-bottom:1px solid #F1F2F6;font-size:12.5px}
 .pv-list .it:last-child{border:0}
 .pv-list .it i{width:9px;height:9px;border-radius:3px}
 .pv-list .it span{flex:1}
@@ -84,12 +84,12 @@ h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;letter-spacing:-1px;font-we
 
 .feats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .feat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px;transition:transform .2s,box-shadow .2s}
-.feat:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(15,23,42,.35)}
+.feat:hover{transform:translateY(-3px);box-shadow:0 18px 40px -24px rgba(26,27,58,.35)}
 .ic{width:46px;height:46px;border-radius:13px;background:var(--mint);color:var(--brandDark);display:grid;place-items:center;margin-bottom:16px}
 .ic svg{width:22px;height:22px}
 .feat h3{font-size:18px;font-weight:700;letter-spacing:-.2px;margin-bottom:6px}
 .feat p{color:var(--muted);font-size:15px}
-.feat.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;background:linear-gradient(135deg,#fff 0%,#EEF3FD 100%)}
+.feat.wide{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:center;background:linear-gradient(135deg,#fff 0%,#ECEBFF 100%)}
 
 /* channels */
 .channels{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:38px 0}
@@ -106,19 +106,19 @@ h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;letter-spacing:-1px;font-we
 .step p{color:var(--muted);font-size:15px}
 
 /* download */
-.dl{background:linear-gradient(160deg,#0F172A,#1D3461);color:#fff;border-radius:16px;padding:56px;display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;position:relative;overflow:hidden}
-.dl:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(91,140,255,.25),transparent 65%)}
+.dl{background:linear-gradient(160deg,#1A1B3A,#2B2870);color:#fff;border-radius:16px;padding:56px;display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center;position:relative;overflow:hidden}
+.dl:after{content:"";position:absolute;right:-120px;top:-120px;width:360px;height:360px;border-radius:50%;background:radial-gradient(circle,rgba(79,70,216,.25),transparent 65%)}
 .dl h2{color:#fff}
-.dl .sub{color:#C3CEE3}
+.dl .sub{color:#C9CAE8}
 .plats{display:grid;gap:12px;position:relative;z-index:1}
 .plat{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:16px 18px;transition:background .2s,border-color .2s}
-.plat:hover{background:rgba(255,255,255,.1);border-color:rgba(127,167,255,.5)}
-.plat .pi{width:46px;height:46px;border-radius:12px;background:rgba(127,167,255,.14);display:grid;place-items:center;color:#7FA7FF;flex:none}
+.plat:hover{background:rgba(255,255,255,.1);border-color:rgba(165,160,255,.5)}
+.plat .pi{width:46px;height:46px;border-radius:12px;background:rgba(165,160,255,.14);display:grid;place-items:center;color:#A5A0FF;flex:none}
 .plat .pi svg{width:24px;height:24px}
 .plat div{flex:1}
 .plat b{display:block;font-size:16px}
-.plat small{color:#9AA9C4;font-size:13.5px}
-.plat .go{font-weight:700;font-size:14px;color:#7FA7FF;white-space:nowrap}
+.plat small{color:#A7A8CB;font-size:13.5px}
+.plat .go{font-weight:700;font-size:14px;color:#A5A0FF;white-space:nowrap}
 
 /* security */
 .sec{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
@@ -140,10 +140,10 @@ footer a:hover{color:var(--ink)}
 .ims{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
 .ims ul{list-style:none;padding:0;margin-top:22px;display:grid;gap:12px}
 .ims li{color:var(--muted);font-size:15px}.ims li b{display:block;color:var(--ink);font-size:16px}
-.tbl{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:0 24px 50px -30px rgba(15,23,42,.45);overflow-x:auto}
+.tbl{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;box-shadow:0 24px 50px -30px rgba(26,27,58,.45);overflow-x:auto}
 .tbl table{width:100%;border-collapse:collapse;font-size:13.5px}
 .tbl th{text-align:left;color:var(--muted);font-weight:600;padding:8px 6px;border-bottom:1px solid var(--line)}
-.tbl td{padding:11px 6px;border-bottom:1px solid #EEF1F6;font-weight:600}
+.tbl td{padding:11px 6px;border-bottom:1px solid #F1F2F6;font-weight:600}
 .tbl small{display:block;color:var(--muted);margin-top:12px}
 .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
 .reveal.in{opacity:1;transform:none}
@@ -164,7 +164,7 @@ footer a:hover{color:var(--ink)}
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="SellOrganise home"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 8l9-5 9 5-9 5z" fill="#fff"/><path d="M3 12.5l9 5 9-5M3 17l9 5 9-5" stroke="#EEF3FD" stroke-width="2" stroke-linejoin="round"/></svg></i>SellOrganise</a>
+    <a class="logo" href="#top" aria-label="SellOrganise home"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22360%22%20height%3D%22360%22%20viewBox%3D%220%200%20360%20360%22%3E%3Ctitle%3Esellorganise%3C/title%3E%3Crect%20width%3D%22360%22%20height%3D%22360%22%20rx%3D%2278%22%20fill%3D%22%234338CA%22/%3E%3Cg%20transform%3D%22translate%28180%20180%29%20scale%281.14%29%20translate%28-180%20-180%29%22%20fill%3D%22%23A5A0FF%22%3E%0A%3Cpath%20d%3D%22M172%2045%20Q180%2041%20188%2045%20L223%2062%20167%2090%20Q164%2092%20164%2096%20V104%20Q164%20108%20168%20110%20L184%20118%20Q191%20121%20191%20115%20V102%20L246%2074%20290%2096%20Q304%20103%20290%20110%20L188%20161%20Q180%20165%20172%20161%20L70%20110%20Q56%20103%2070%2096Z%22/%3E%0A%3Cpath%20fill%3D%22white%22%20d%3D%22M55%20126%20Q55%20113%2067%20119%20L161%20166%20Q173%20172%20173%20185%20V207%20L98%20169%20Q90%20165%2090%20174%20Q90%20181%2096%20184%20L162%20217%20Q173%20223%20173%20235%20V303%20Q173%20315%20162%20310%20L66%20262%20Q55%20256%2055%20243%20V215%20L129%20252%20Q138%20257%20138%20247%20Q138%20241%20132%20238%20L66%20205%20Q55%20199%2055%20186Z%22/%3E%0A%3Cpath%20fill-rule%3D%22evenodd%22%20d%3D%22M187%20185%20Q187%20172%20199%20166%20L293%20119%20Q305%20113%20305%20126%20V243%20Q305%20256%20294%20262%20L198%20310%20Q187%20315%20187%20303Z%20M218%20205%20Q218%20195%20227%20190%20L265%20171%20Q274%20166%20274%20176%20V225%20Q274%20234%20265%20239%20L227%20258%20Q218%20263%20218%20253Z%22/%3E%3C/g%3E%3C/svg%3E" alt="" width="32" height="32" style="margin-right:9px;vertical-align:middle">SellOrganise</a>
     <div class="links"><a href="#features">Features</a><a href="#ims">Inventory</a><a href="#how">How it works</a><a href="#download">Download</a><a href="#safe">Security</a></div>
     <a class="btn btn-primary" href="https://app.sellorganise.online/">Open app</a>
   </div>
@@ -274,6 +274,9 @@ footer a:hover{color:var(--ink)}
   <div class="wrap">
     <div class="head reveal"><div class="eyebrow">Latest update · 25 December 2026</div><h2>What's new</h2></div>
     <div class="sec">
+      <div class="reveal"><b>A new look</b><span>New logo and colours, a darker menu that opens when you point at it, and new login and code screens on PC, phone and web.</span></div>
+      <div class="reveal"><b>Help inside the app</b><span>Ask how to do something and jump to the right page, or ask the team for a callback.</span></div>
+      <div class="reveal"><b>Product photos</b><span>Add a picture to each product and see it in your product and inventory lists.</span></div>
       <div class="reveal"><b>Better on phones</b><span>Open the web app on your phone and you now get the phone layout. On iPhone, use Share, then Add to Home Screen.</span></div>
       <div class="reveal"><b>Stock update to Amazon</b><span>Switch it on for an account, test a few SKUs first, and the app sends your stock to your Amazon listings.</span></div>
       <div class="reveal"><b>Amazon order sync</b><span>Add your Amazon keys once and the orders you ship yourself come in on their own.</span></div>
@@ -310,7 +313,7 @@ footer a:hover{color:var(--ink)}
 <section id="download" style="padding-top:10px">
   <div class="wrap">
     <div class="dl reveal">
-      <div><div class="eyebrow" style="color:#7FA7FF">Download</div><h2>Use it everywhere</h2><p class="sub">One login works on all three. Sign in with your email and password, then the 6-digit code we send you.</p></div>
+      <div><div class="eyebrow" style="color:#A5A0FF">Download</div><h2>Use it everywhere</h2><p class="sub">One login works on all three. Sign in with your email and password, then the 6-digit code we send you.</p></div>
       <div class="plats">
         <a class="plat" href="https://app.sellorganise.online/"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 010 18M12 3a14 14 0 000 18"/></svg></span><div><b>Web app</b><small>Any browser · nothing to install</small></div><span class="go">Open →</span></a>
         <a class="plat" href="https://github.com/storeplexs-prog/sellorganise/releases/latest/download/SellOrganise-Setup.exe"><span class="pi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span><div><b>Windows PC</b><small>SellOrganise-Setup.exe · installs in seconds</small></div><span class="go">Download ↓</span></a>
