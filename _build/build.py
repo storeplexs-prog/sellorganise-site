@@ -232,13 +232,28 @@ page('updates.html', "What's new in SellOrganise", 'Latest features and fixes in
      banner("What's new", 'Newest first. Apps show an update popup by themselves.') +
      '<section><div class="wrap news">' + ''.join(f'<article><h2>{t}</h2><p>{d}</p></article>' for t, d in NEWS) + '</div></section>', band=False)
 
+# Our team: _build/team.json is a list of {"name", "role", "photo"}; photos go in team/.
+# The section is shown only once real people are listed.
+TEAM = json.load(open(os.path.join(ROOT, '_build/team.json')))
+
+
+def person(m):
+    name = html.escape(m['name'])
+    face = (f'<img src="{html.escape(m["photo"])}" alt="{name}" loading="lazy">' if m.get('photo')
+            else f'<span>{"".join(w[0] for w in name.split()[:2])}</span>')
+    return f'<figure class="person rv"><div>{face}</div><figcaption><b>{name}</b>{html.escape(m["role"])}</figcaption></figure>'
+
+
+TEAM_HTML = ('<section class="white"><div class="wrap">' + head('The people behind SellOrganise', 'Who you talk to when you need help.') +
+             '<div class="team">' + ''.join(person(m) for m in TEAM) + '</div></div></section>') if TEAM else ''
+
 page('about.html', 'About SellOrganise | Built by online sellers in India', 'SellOrganise is made by a team that sells online and needed one place for orders, stock and labels.',
      banner('Made by people who pack parcels', 'We sell online ourselves. We built SellOrganise to run our own seller accounts, and use it every day.') +
      '<section><div class="wrap"><div class="cards">' +
      card('box', 'From our own shelf', 'Features start from a real problem in daily dispatch.') +
      card('team', 'Set up with you', 'Each company is set up by us, with a person to talk to.') +
      card('scan', 'Careful with data', 'Login codes by email, access by role, and labels deleted after a set time. <a href="privacy.html">Privacy and data handling</a>.') +
-     '</div></div></section>')
+     '</div></div></section>' + TEAM_HTML)
 
 FAQ = [('Can I sign up on my own?', 'No. Send an enquiry and we set up your company account.'),
        ('Which channels work?', 'Flipkart and Amazon connect by API for orders. Meesho, Etsy and Shopify work through their files.'),
