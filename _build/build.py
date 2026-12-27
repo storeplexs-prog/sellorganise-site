@@ -76,7 +76,7 @@ BAND = ('<section><div class="wrap"><div class="band rv"><div><h2>Want this for 
 def page(file, title, desc, body, extra_ld=None, band=True):
     url = SITE + file
     ld = [{'@context': 'https://schema.org', '@type': 'Organization', 'name': 'SellOrganise',
-           'url': SITE, 'logo': SITE + 'logo.svg', 'email': 'support@sellorganise.online'}]
+           'url': SITE, 'logo': SITE + 'logo.png', 'email': 'support@sellorganise.online'}]
     if extra_ld:
         ld.append(extra_ld)
     links = ''
@@ -101,8 +101,8 @@ def page(file, title, desc, body, extra_ld=None, band=True):
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{SITE}og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#071F19">
-<link rel="icon" href="logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#121229">
+<link rel="icon" href="logo.png" type="image/png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
@@ -113,7 +113,7 @@ def page(file, title, desc, body, extra_ld=None, band=True):
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="wrap">
-<a class="logo" href="./"><img src="logo.svg" alt="" width="34" height="34">SellOrganise</a>
+<a class="logo" href="./"><img src="logo.png" alt="" width="34" height="34">SellOrganise</a>
 <nav aria-label="Main">{links}</nav>
 <a class="btn btn-mari" href="{APP}">Open app</a>
 <button class="menu" aria-expanded="false">Menu</button>
@@ -148,7 +148,7 @@ page('', 'SellOrganise | Order and inventory management software for Flipkart, A
 <p>Order and inventory software for companies that sell on Flipkart, Amazon, Meesho and more. Pack faster, keep stock right and stop jumping between tabs.</p>
 <div class="cta"><a class="btn btn-mari" href="contact.html">Book a free demo</a><a class="btn btn-line" href="how-it-works.html">See how it works</a></div></div>
 <div class="sorter" aria-hidden="true"><div class="belt"></div><div class="scan"></div>
-<div class="bins"><div class="bin"><b>12</b><small>SKU A</small></div><div class="bin"><b>8</b><small>SKU B</small></div><div class="bin"><b>5</b><small>KIT C</small></div></div></div>
+<div class="bins"><div class="bin"><b>12</b><small>Cycle light</small></div><div class="bin"><b>8</b><small>Cycle lock</small></div><div class="bin"><b>5</b><small>Induction grill</small></div></div></div>
 </div><div class="tape" aria-hidden="true"><div>{TAPE}</div></div></div>
 <section><div class="wrap">{head("One order, from start to finish", "Scroll and follow the parcel.")}
 <div class="journey"><div class="track"><i></i></div><div class="parcel" aria-hidden="true"></div>
@@ -189,7 +189,7 @@ def rows(data):
 
 SORT = '<div class="sortdemo" aria-hidden="true">' + ''.join(
     f'<div data-k="{k}" style="--c:{c}"><span>{k}</span><span class="code"></span></div>'
-    for k, c in [('SKU B, courier 2', '#FF6B4A'), ('SKU A, courier 1', '#0C2F26'), ('KIT C, courier 1', '#FFB627'), ('SKU A, courier 2', '#0C2F26'), ('SKU B, courier 1', '#FF6B4A')]) + '</div>'
+    for k, c in [('Cycle lock, courier 2', '#FF6B4A'), ('Cycle light, courier 1', '#1A1B3A'), ('Induction grill, courier 1', '#A5A0FF'), ('Cycle light, courier 2', '#1A1B3A'), ('Cycle lock, courier 1', '#FF6B4A')]) + '</div>'
 
 page('features.html', 'Features | SellOrganise multi-channel order, label and inventory software',
      'Shipments, picklists, manifests, scan and pack, label sorting, inventory with kits, returns and reports for marketplace sellers.',
@@ -274,7 +274,7 @@ page('contact.html', 'Enquiry | Contact SellOrganise', 'Send an enquiry for Sell
 <label>Mobile number<input name="phone" required type="tel" inputmode="tel" pattern="[0-9+ \\-]{{10,15}}" maxlength="15" autocomplete="tel"></label>
 <label>Email<input name="email" required type="email" maxlength="120" autocomplete="email"></label>
 <label>Orders per day<select name="orders"><option>Under 20</option><option>20 to 100</option><option>100 to 500</option><option>Over 500</option></select></label>
-<label>Main channel<select name="channel"><option>Flipkart</option><option>Amazon</option><option>Meesho</option><option>More than one</option><option>Other</option></select></label>
+<label>Main channel<select name="channel"><option>Flipkart</option><option>Amazon</option><option>Meesho</option><option>More than one</option><option>All channels</option><option>Other</option></select></label>
 <label class="full">What do you need?<textarea name="message" rows="4" maxlength="1000"></textarea></label>
 <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
 <p class="full" style="font-size:14px">We use these details only to answer you. See <a href="privacy.html">privacy</a>.</p>

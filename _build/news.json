@@ -1,5 +1,9 @@
 [
 [
+"Faster listings, clearer account errors",
+"Switch between accounts while listings load, and the last listing shows at once. The Channels page now says why an account is not syncing."
+],
+[
 "Process orders as they arrive",
 "Switch it on in Processing Preferences and new Flipkart orders are packed and marked ready to dispatch, even with your PC off."
 ],

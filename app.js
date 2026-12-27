@@ -6,8 +6,8 @@ if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es
 
 /* parcels ride the belt, get scanned and drop into their SKU bin */
 var so=$('.sorter');
-if(so&&!still){var bins=$$('.bin',so),skus=['SKU A','SKU B','KIT C'],live=0;
- var drop=function(){if(document.hidden||live>3)return;live++;var k=Math.floor(Math.random()*3),el=document.createElement('div');el.className='lbl';el.innerHTML=skus[k]+'<i></i>Sample';so.appendChild(el);
+if(so&&!still){var bins=$$('.bin',so),skus=['Cycle light','Cycle lock','Induction grill'],live=0;
+ var drop=function(){if(document.hidden||live>3)return;live++;var k=Math.floor(Math.random()*3),el=document.createElement('div');el.className='lbl';el.innerHTML=skus[k]+'<i></i>Order';so.appendChild(el);
   var w=so.clientWidth,b=bins[k],x=b.offsetLeft+b.offsetWidth/2-el.offsetWidth/2,mid=w*.46-48;
   var a=el.animate([{transform:'translate(-60px,0)',opacity:0},{transform:'translate(0,0)',opacity:1,offset:.08},{transform:'translate('+mid+'px,0)',offset:.45},{transform:'translate('+x+'px,0)',offset:.68},{transform:'translate('+x+'px,230px) rotate('+(k-1)*9+'deg) scale(.6)',opacity:0}],{duration:4200,easing:'linear'});
   a.onfinish=function(){el.remove();live--;var n=$('b',b);n.textContent=+n.textContent+1;b.classList.add('hit');setTimeout(function(){b.classList.remove('hit')},260)}};
