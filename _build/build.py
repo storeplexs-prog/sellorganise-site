@@ -146,7 +146,7 @@ page('', 'SellOrganise | Order and inventory management software for Flipkart, A
 <p>Order and inventory software for companies that sell on Flipkart, Amazon, Meesho and more. Pack faster, keep stock right and stop jumping between tabs.</p>
 <div class="cta"><a class="btn btn-mari" href="contact.html">Book a free demo</a><a class="btn btn-line" href="how-it-works.html">See how it works</a></div></div>
 <div class="sorter" aria-hidden="true"><div class="belt"></div><div class="scan"></div>
-<div class="bins"><div class="bin"><b>12</b><small>Cycle light</small></div><div class="bin"><b>8</b><small>Cycle lock</small></div><div class="bin"><b>5</b><small>Induction grill</small></div></div></div>
+<div class="bins"><div class="bin"><b>12</b><small>Phone case</small></div><div class="bin"><b>8</b><small>Water bottle</small></div><div class="bin"><b>5</b><small>T-shirt</small></div></div></div>
 </div><div class="tape" aria-hidden="true"><div>{TAPE}</div></div></div>
 <section><div class="wrap">{head("One order, from start to finish", "Scroll and follow the parcel.")}
 <div class="journey"><div class="track"><i></i></div><div class="parcel" aria-hidden="true"></div>
@@ -187,7 +187,7 @@ def rows(data):
 
 SORT = '<div class="sortdemo" aria-hidden="true">' + ''.join(
     f'<div data-k="{k}" style="--c:{c}"><span>{k}</span><span class="code"></span></div>'
-    for k, c in [('Cycle lock, courier 2', '#FF6B4A'), ('Cycle light, courier 1', '#1A1B3A'), ('Induction grill, courier 1', '#A5A0FF'), ('Cycle light, courier 2', '#1A1B3A'), ('Cycle lock, courier 1', '#FF6B4A')]) + '</div>'
+    for k, c in [('Water bottle, courier 2', '#FF6B4A'), ('Phone case, courier 1', '#1A1B3A'), ('T-shirt, courier 1', '#A5A0FF'), ('Phone case, courier 2', '#1A1B3A'), ('Water bottle, courier 1', '#FF6B4A')]) + '</div>'
 
 page('features.html', 'Features | SellOrganise multi-channel order, label and inventory software',
      'Shipments, picklists, manifests, scan and pack, label sorting, inventory with kits, returns and reports for marketplace sellers.',
