@@ -1,0 +1,214 @@
+[
+[
+"Process orders as they arrive",
+"Switch it on in Processing Preferences and new Flipkart orders are packed and marked ready to dispatch, even with your PC off."
+],
+[
+"Auto Processor history",
+"One table for every run: single and multi quantity orders by channel, with combined files, labels, invoices and order sheets. Runs made while your PC is off show too."
+],
+[
+"Faster, steadier order sync",
+"Marketplace sync now runs on our cloud service, so it no longer stops at a daily limit. Update the app to use labels and marketplace actions."
+],
+[
+"My Account",
+"Profile, business details, change password and your plan with credits."
+],
+[
+"Scheduled reports and business details",
+"Report history, reports on a schedule, a place for your GSTIN and address, a picklist limit and mark as scanned."
+],
+[
+"Copy any text",
+"Select and copy text on any page of the app."
+],
+[
+"Backup and claims",
+"Save all records to one password-locked file and restore from it. Start a Flipkart claim from the Returns page."
+],
+[
+"More order filters",
+"Filter shipments by channel, SKU, category, courier, state, quantity, date, payment and hours left to dispatch."
+],
+[
+"New stock logs",
+"Every stock change in one table, with channel, category and date filters. Stock blocked by upcoming orders is shown too."
+],
+[
+"Putaway lists",
+"Pick cancelled orders or returns, scan the parcels, choose shelf and good or bad, then complete. Stock goes live on completion."
+],
+[
+"3 months of orders to search",
+"Older Flipkart and Amazon orders and returns are brought in, without touching stock."
+],
+[
+"No double printing",
+"Downloaded labels are marked. Printing again shows a warning and asks why."
+],
+[
+"Auto process with the PC off",
+"Schedules pack Flipkart orders and make the label. With Manifest they are also marked ready to dispatch."
+],
+[
+"Pack verification",
+"Scan the parcel, then every item. A wrong item is caught before it leaves."
+],
+[
+"Listings page",
+"Account by account: Flipkart listings with price and stock, and open orders."
+],
+[
+"Popups, refresh and fresh labels",
+"Waiting Flipkart labels are made again on every download, Ready to dispatch is in Actions, messages pop up in green or red, and a refresh keeps your page."
+],
+[
+"More from the Flipkart API",
+"Pickup OTP and courier manifest, change a price, cancel an order, and sync every listing from inside the app."
+],
+[
+"Stock moves with the order",
+"Stock goes down when an order comes, upcoming orders block it, and a cancelled parcel that was already made up returns through Putaway."
+],
+[
+"New Auto Processor",
+"Schedules with ship-by criteria, a manual run, and history by day and channel with downloads."
+],
+[
+"Meesho stock in one file",
+"Add the Meesho inventory file once, then download it any day with today's stock and upload it on Meesho."
+],
+[
+"More through the APIs",
+"Flipkart returns and handover codes, new batch and label pages, and channel switches for sync and label print."
+],
+[
+"New Shipments and Returns",
+"Tables with tabs, column filters, bulk actions and CSV. Upcoming orders stay apart from new ones."
+],
+[
+"New order screens",
+"Order cards with photo and status, labels and invoices one by one or many as one PDF, and an order page with shipping details, timeline and history."
+],
+[
+"Parent products and shelf sorting",
+"See products grouped by parent SKU, print labels in shelf order, and get an email after each scheduled run."
+],
+[
+"Flipkart labels and stock",
+"Pack Flipkart orders, download their labels, mark them ready to dispatch, and send your stock to your listings."
+],
+[
+"Today at a glance",
+"Today against yesterday, orders that are due or late, and the last 7 days for each account."
+],
+[
+"Schedules and daily report",
+"Process orders at set times and save a report each day, while the app is open."
+],
+[
+"More ways to work",
+"Scan stock in, create putaway, archive channel SKUs, set bin capacity, upload bins and categories in bulk, print product barcodes, choose the label sort order, filter returns by date and see your downloaded reports."
+],
+[
+"Plan your stock",
+"See what will run out, in how many days, and how many pieces to buy."
+],
+[
+"More product details",
+"Keep size, weight, HSN, MRP, brand and lead time for each product, one by one or from Excel."
+],
+[
+"Faster order work",
+"Filter shipments by quantity, date and category, hand over many orders at once, and spot overdue returns."
+],
+[
+"A new look",
+"New logo and colours, a darker menu that opens when you point at it, and new login and code screens on PC, phone and web."
+],
+[
+"Help inside the app",
+"Ask how to do something and jump to the right page, or ask the team for a callback."
+],
+[
+"Product photos",
+"Add a picture to each product and see it in your product and inventory lists."
+],
+[
+"Easier updates",
+"A new update card in the apps, downloads that carry on after a dropped connection, and a desktop shortcut made for you on PC."
+],
+[
+"Better on phones",
+"Open the web app on your phone and you now get the phone layout. On iPhone, use Share, then Add to Home Screen."
+],
+[
+"Stock update to Amazon",
+"Switch it on for an account, test a few SKUs first, and the app sends your stock to your Amazon listings."
+],
+[
+"Amazon order sync",
+"Add your Amazon keys once and the orders you ship yourself come in on their own."
+],
+[
+"Yearly password change",
+"The app asks for a new password once a year."
+],
+[
+"Choose what each person sees",
+"Admins can give a team member only their parts of the app, and new passwords must be strong."
+],
+[
+"Stock files for panels",
+"Upload the stock file from Flipkart, Meesho or Amazon and get it back filled with your quantities."
+],
+[
+"One upload for every panel",
+"Choose the order and return reports of all your accounts together. A repeated order ID is never added twice, and stock updates by itself."
+],
+[
+"Bigger phone app",
+"A new home screen and a Tools tab with inventory, stock update, SKU linking, returns and reports."
+],
+[
+"Better labels",
+"The master SKU is printed in the empty space on Amazon labels, the packing list counts the pieces to pack, and a laptop touchpad now scrolls the label sorter."
+],
+[
+"Combo stock is automatic",
+"Add stock only to single items. A bundle shows how many can be made and names any item that still needs stock."
+],
+[
+"Fixes to orders and stock",
+"Unshipped Amazon orders stay pending, older files no longer move an order backwards, bundles hold the stock of their parts, and deleted sample tasks stay deleted."
+],
+[
+"Channels made easier",
+"Add details or change the name on each account."
+],
+[
+"Start fresh",
+"Admins can clear inventory and channel listings from Settings; orders stay."
+],
+[
+"Upload listings",
+"Add the channel SKUs of every account from its listing file, then make one master SKU for the matching ones. Works with Flipkart listing files, the Meesho inventory file, Etsy and Shopify exports."
+],
+[
+"New Android app",
+"A simpler phone design with a camera scanner and the label sorter."
+],
+[
+"Correct order counts",
+"A repeated order ID is now counted once."
+],
+[
+"Order details page",
+"Label and invoice download, found by order or tracking ID."
+],
+[
+"Cleaner labels",
+"The SKU is one small line at the bottom."
+]
+]
