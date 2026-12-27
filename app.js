@@ -38,10 +38,11 @@ if(sd){var items=$$('div',sd),sorted=false;
 /* enquiry */
 var f=$('#enquiry');
 if(f){var msg=$('.msg',f),btn=$('button',f);
+ fetch(f.action).catch(function(){}); // wakes the server while the form is being filled
  f.addEventListener('submit',function(e){e.preventDefault();msg.className='msg';
   if(!f.reportValidity())return;
   var d={};new FormData(f).forEach(function(v,k){d[k]=v});
-  btn.disabled=true;btn.textContent='Sending…';
+  btn.disabled=true;btn.textContent='Sending…';msg.className='msg';msg.textContent='Sending, please wait a few seconds.';
   fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
   .then(function(r){return r.json()}).then(function(r){if(!r.ok)throw new Error(r.error);f.reset();msg.className='msg good';msg.textContent='Enquiry sent. We will call or email you.'})
   .catch(function(x){msg.className='msg bad';msg.textContent=(x&&x.message&&!/fetch|JSON/i.test(x.message)?x.message:'Could not send.')+' You can also write to support@sellorganise.online.'})
