@@ -244,7 +244,7 @@ TEAM = json.load(open(os.path.join(ROOT, '_build/team.json')))
 
 def person(m):
     name = html.escape(m['name'])
-    face = (f'<img src="{html.escape(m["photo"])}" alt="{name}" loading="lazy">' if m.get('photo')
+    face = (f'<img src="{html.escape(m["photo"])}?v={stamp(m["photo"])}" alt="{name}" loading="lazy">' if m.get('photo')
             else f'<span>{"".join(w[0] for w in name.split()[:2])}</span>')
     return f'<figure class="person rv"><div>{face}</div><figcaption><b>{name}</b>{html.escape(m["role"])}</figcaption></figure>'
 
