@@ -249,7 +249,7 @@ def person(m):
     return f'<figure class="person rv"><div>{face}</div><figcaption><b>{name}</b>{html.escape(m["role"])}</figcaption></figure>'
 
 
-TEAM_HTML = ('<section class="white"><div class="wrap">' + head('The people behind SellOrganise', '“We sell online ourselves, so we build every screen for the person packing the next order.”') +
+TEAM_HTML = ('<section class="white"><div class="wrap">' + head('Meet our team', 'Great businesses are built one well-packed order at a time.') +
              '<div class="team">' + ''.join(person(m) for m in TEAM) + '</div></div></section>') if TEAM else ''
 
 page('about.html', 'About SellOrganise | Built by online sellers in India', 'SellOrganise is made by a team that sells online and needed one place for orders, stock and labels.',
