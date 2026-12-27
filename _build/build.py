@@ -4,7 +4,6 @@ import json, os, html, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://sellorganise.online/'
-APP = 'https://app.sellorganise.online/'
 DL = 'https://github.com/storeplexs-prog/sellorganise/releases/latest/download/'
 ENQUIRY = 'https://asia-south1-sellorganise-6878f.cloudfunctions.net/enquiry'
 NEWS = json.load(open(os.path.join(ROOT, '_build/news.json')))
@@ -115,7 +114,6 @@ def page(file, title, desc, body, extra_ld=None, band=True):
 <header><div class="wrap">
 <a class="logo" href="./"><img src="logo.png" alt="" width="34" height="34">SellOrganise</a>
 <nav aria-label="Main">{links}</nav>
-<a class="btn btn-mari" href="{APP}">Open app</a>
 <button class="menu" aria-expanded="false">Menu</button>
 </div></header>
 <main id="main">
@@ -124,7 +122,7 @@ def page(file, title, desc, body, extra_ld=None, band=True):
 </main>
 <footer><div class="wrap">
 <div>&copy; 2026 SellOrganise. Order and stock software for online sellers in India.</div>
-<div><a href="features.html">Features</a><a href="{APP}">Web app</a><a href="./#download">Download</a><a href="privacy.html">Privacy</a><a href="mailto:support@sellorganise.online">support@sellorganise.online</a></div>
+<div><a href="features.html">Features</a><a href="./#download">Download</a><a href="privacy.html">Privacy</a><a href="mailto:support@sellorganise.online">support@sellorganise.online</a></div>
 </div></footer>
 <script src="app.js?v={stamp("app.js")}" defer></script>
 </body>
@@ -167,7 +165,7 @@ page('', 'SellOrganise | Order and inventory management software for Flipkart, A
 <div class="row"><button type="button" data-a="order">New order</button><button type="button" data-a="cancel">Cancel, no label yet</button><button type="button" data-a="late">Cancel after label</button></div>
 <ul class="log" aria-live="polite"></ul></div></div></section>
 <section id="download"><div class="wrap">{head("Use it on every screen", "One login for web, Windows and Android.")}<div class="cards">
-<a class="card rv" href="{APP}" style="text-decoration:none"><h3>Web app</h3><p>Opens in any browser. Nothing to install.</p></a>
+<div class="card rv"><h3>Web app</h3><p>Runs in any browser. The link comes with your login.</p></div>
 <a class="card rv" href="{DL}SellOrganise-Setup.exe" style="text-decoration:none"><h3>Windows PC</h3><p>Download SellOrganise-Setup.exe.</p></a>
 <a class="card rv" href="{DL}SellOrganise.apk" style="text-decoration:none"><h3>Android phone</h3><p>Download the APK and allow the install.</p></a>
 </div></div></section>''',
