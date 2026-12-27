@@ -1,6 +1,6 @@
 # Builds every page of the website:  python3 _build/build.py
 # News entries are in _build/news.json, newest first.
-import json, os, html
+import json, os, html, hashlib
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = 'https://sellorganise.online/'
@@ -47,6 +47,11 @@ ICONS = {
     'chart': '<path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/>',
     'team': '<circle cx="9" cy="8" r="3.500"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6"/><path d="M16 5a3.500 3.500 0 0 1 0 6M18 14c2 1 3 3 3 6"/>',
 }
+
+
+def stamp(name):
+    # changes when the file changes, so browsers never show a page with an old stylesheet
+    return hashlib.md5(open(os.path.join(ROOT, name), 'rb').read()).hexdigest()[:8]
 
 
 def card(icon, title, text, cls=''):
@@ -101,7 +106,7 @@ def page(file, title, desc, body, extra_ld=None, band=True):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v={stamp("style.css")}">
 <script>document.documentElement.className='js'</script>
 <script type="application/ld+json">{json.dumps(ld)}</script>
 </head>
@@ -121,7 +126,7 @@ def page(file, title, desc, body, extra_ld=None, band=True):
 <div>&copy; 2026 SellOrganise. Order and stock software for online sellers in India.</div>
 <div><a href="features.html">Features</a><a href="{APP}">Web app</a><a href="./#download">Download</a><a href="privacy.html">Privacy</a><a href="mailto:support@sellorganise.online">support@sellorganise.online</a></div>
 </div></footer>
-<script src="app.js" defer></script>
+<script src="app.js?v={stamp("app.js")}" defer></script>
 </body>
 </html>
 '''
