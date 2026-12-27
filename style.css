@@ -156,8 +156,8 @@ footer a{display:inline-block;text-decoration:none;margin-right:18px}footer .wra
 .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,260px));gap:28px}
 .person>div{aspect-ratio:1;border-radius:28px 28px 6px 28px;overflow:hidden;background:var(--pine);display:grid;place-items:center;transition:transform .35s,border-radius .35s}
 .person:hover>div{transform:translateY(-8px);border-radius:6px 28px 28px 28px}
-.person img{width:100%;height:100%;object-fit:cover;filter:grayscale(1);transition:filter .4s,transform .6s}
-.person:hover img{filter:none;transform:scale(1.05)}
+.person img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.person:hover img{transform:scale(1.05)}
 .person span{font:800 64px var(--disp);color:var(--mari)}
 .person figcaption{margin-top:14px;color:var(--muted);font-size:15px}.person b{display:block;font:700 20px var(--disp);color:var(--ink)}
 @view-transition{navigation:auto}
