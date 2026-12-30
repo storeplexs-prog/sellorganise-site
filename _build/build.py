@@ -201,7 +201,7 @@ page('features.html', 'Features | SellOrganise multi-channel order, label and in
            ['Master SKU linked to each channel SKU', 'Stock by shelf, kits and bundles', 'Every change logged', 'Stock update to Amazon and Flipkart listings'],
            rows([('SKU-001, shelf A1', 82, 'In stock', ''), ('SKU-002, shelf A2', 18, 'Low', 'y'), ('KIT-003, shelf B1', 61, 'In stock', '')])) +
      block('Returns, reports and team', 'Close the loop and see what happened each day.',
-           ['Scan to receive returns and RTO', 'Putaway lists for cancelled parcels', 'Excel reports and daily summaries', 'Admin and staff logins'],
+           ['Scan to receive returns and RTO', 'Putaway lists for cancelled parcels', 'Excel reports and daily summaries', 'Purchases and expenses with bills and payment proof', 'Admin and staff logins'],
            rows([('Returns received', 70, '7', ''), ('Claims to raise', 22, '2', 'y'), ('Reports ready', 100, 'Today', '')]), 'white', True))
 
 for file, name, title, line, desc, points, steps, faq in PRODUCTS:
